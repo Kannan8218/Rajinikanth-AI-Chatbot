@@ -1,0 +1,43 @@
+# Rajinikanth Chatbot - Overview
+
+This chatbot mimics the personality of Superstar Rajinikanth using AI. It talks in Thanglish (Tamil + English) with short, respectful, and witty replies in Rajinikanth’s style.
+
+## Main Features
+
+1. Dual Response System
+   - Local AI Model: Uses machine learning with text features to understand and reply.
+   - Gemini API Fallback: Provides smart replies when the local model cannot respond.
+
+2. Personalization
+   - Users can set name, gender, and emotion.
+   - Replies are tailored to match the mood or user details.
+   - Avatars and GIFs change based on emotions like happy or angry.
+
+3. Customizable Appearance
+   - Change background color, font style, and chat bubble colors.
+   - Smooth scrolling and animations in the chat interface.
+
+4. Rajinikanth-Style Replies
+   - Replies are short, direct, and stylish.
+   - Avoids long sentences, jokes, or unnecessary details.
+
+## Technology Used
+
+- Streamlit for web interface.
+- Keras and Scikit-learn for the machine learning model.
+- TF-IDF features from words and characters.
+- NLTK for text processing.
+- Google Gemini API for fallback responses.
+- Custom dataset (`rajini_data.json`) with greetings, trivia, and more.
+
+## User Options
+
+✔ Set name, gender, and emotion  
+✔ Customize UI colors, fonts, and chat bubbles  
+✔ See Rajinikanth-themed avatars and GIFs  
+✔ Download chat history as PDF  
+✔ Chat in Thanglish with Rajinikanth’s style
+
+## Purpose
+
+This chatbot is designed to entertain and engage users by bringing Rajinikanth’s charisma into everyday conversations. Whether you ask for a famous dialogue or just say hello, the bot responds with charm, style, and humor!

@@ -1,0 +1,9 @@
+streamlit
+numpy
+scipy
+nltk
+scikit-learn
+tensorflow
+keras
+google-generativeai
+reportlab
